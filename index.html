@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>英語單字互動測驗導覽 | Interactive English Study Hub</title>
+  <title>英文字彙字識 3-3 線上測驗導覽 | AMC Vocabulary Ch. 3-3</title>
   <style>
     /* ==========================================================================
        Design System & Custom Properties (Astro / Tailwind Slate & Indigo Palette)
@@ -238,12 +238,20 @@
     }
 
     .card-title {
-      margin: 0 0 0.45rem;
+      margin: 0 0 0.25rem;
       font-size: 1.15rem;
       font-weight: 700;
       color: var(--text-primary);
       line-height: 1.35;
       transition: color 0.18s ease;
+    }
+
+    .card-subtitle-en {
+      margin: 0 0 0.55rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      line-height: 1.35;
     }
 
     .quiz-card:hover .card-title {
@@ -346,26 +354,26 @@
     <header class="hub-header">
       <div class="badge-pill">
         <span class="badge-dot" aria-hidden="true"></span>
-        <span>英語單字互動測驗導覽 · Interactive English Study Hub</span>
+        <span>AMC English Vocabulary · Chapter 3-3</span>
       </div>
-      <h1 class="hub-title">線上互動英語測驗練習中心</h1>
+      <h1 class="hub-title">英文字彙字識 3-3 線上測驗導覽</h1>
       <p class="hub-subtitle">
-        請點擊下方任一張練習卡片，即可直接開啟對應的互動測驗網頁進行單字填空與選擇題練習。
+        Select a practice mode below to launch the interactive Chapter 3-3 vocabulary quiz.
       </p>
     </header>
 
     <!-- Quiz Links List -->
     <section class="quiz-grid" aria-label="測驗網頁列表">
-      <!-- Card 1: Structured Fill-in-the-Blank Quizzes -->
+      <!-- Card 1: Sequential Fill-in-the-Blank Quiz -->
       <a
-        href="https://hongliji.github.io/lt-b1-l7-fillin-quizzes/"
+        href="https://hongliji.github.io/poc-amc-vocabulary-ch3-3-fillin-astro/"
         target="_blank"
         rel="noopener noreferrer"
         class="quiz-card card-indigo"
-        aria-label="開啟 龍騰 B1 L7 單字填空測驗 (Fill-in-the-Blank Quizzes)"
+        aria-label="開啟 英文字彙字識 3-3 — 填空練習 (依序)"
       >
         <div class="card-icon-wrap" aria-hidden="true">
-          <!-- Pencil / Structured Edit Icon -->
+          <!-- Pencil / Sequential Edit Icon -->
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 20h9" />
             <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
@@ -374,11 +382,12 @@
 
         <div class="card-body">
           <div class="card-meta">
-            <span class="mode-tag">循序單元練習 · Structured Sets</span>
+            <span class="mode-tag">Fill-in · Sequential</span>
           </div>
-          <h2 class="card-title">龍騰 B1 L7 單字填空測驗 (Fill-in-the-Blank Quizzes)</h2>
+          <h2 class="card-title">英文字彙字識 3-3 — 填空練習 (依序)</h2>
+          <p class="card-subtitle-en">AMC Vocabulary Ch. 3-3 — Fill-in-the-Blank Quiz (Sequential)</p>
           <p class="card-desc">
-            針對龍騰版第一冊第七課（Longteng B1 L7）規劃的分組單字填空練習，適合依單元進度逐步熟悉拼字與語境用法。
+            Practice Chapter 3-3 vocabulary in order by typing the exact English words from Traditional Chinese definitions and sentence context.
           </p>
         </div>
 
@@ -391,13 +400,13 @@
         </div>
       </a>
 
-      <!-- Card 2: Randomized Fill-in-the-Blank Quizzes -->
+      <!-- Card 2: Shuffled Fill-in-the-Blank Quiz -->
       <a
-        href="https://hongliji.github.io/lt-b1-l7-fillin-shuffle-quizzes/"
+        href="https://hongliji.github.io/poc-amc-vocabulary-ch3-3-fillin-shuffle-astro/"
         target="_blank"
         rel="noopener noreferrer"
         class="quiz-card card-emerald"
-        aria-label="開啟 龍騰 B1 L7 單字隨機填空測驗 (Random Fill-in Quizzes)"
+        aria-label="開啟 英文字彙字識 3-3 — 填空練習 (隨機)"
       >
         <div class="card-icon-wrap" aria-hidden="true">
           <!-- Shuffle / Random Drill Icon -->
@@ -412,11 +421,12 @@
 
         <div class="card-body">
           <div class="card-meta">
-            <span class="mode-tag">隨機混合複習 · Randomized Drill</span>
+            <span class="mode-tag">Fill-in · Shuffled</span>
           </div>
-          <h2 class="card-title">龍騰 B1 L7 單字隨機填空測驗 (Random Fill-in Quizzes)</h2>
+          <h2 class="card-title">英文字彙字識 3-3 — 填空練習 (隨機)</h2>
+          <p class="card-subtitle-en">AMC Vocabulary Ch. 3-3 — Fill-in-the-Blank Quiz (Shuffled)</p>
           <p class="card-desc">
-            打亂題目順序的隨機單字填空挑戰，專為龍騰 B1 L7 設計的綜合測驗模式，檢視真實記憶深度與臨場反應。
+            Test your recall with randomized question order to reinforce spelling and active vocabulary retention across Chapter 3-3.
           </p>
         </div>
 
@@ -429,13 +439,13 @@
         </div>
       </a>
 
-      <!-- Card 3: Single-Choice Quizzes Hub -->
+      <!-- Card 3: Single-Choice Quiz -->
       <a
-        href="https://hongliji.github.io/poc-single-choice-quizzes-astro/"
+        href="https://hongliji.github.io/poc-amc-vocabulary-ch3-3-single-choice-astro/"
         target="_blank"
         rel="noopener noreferrer"
         class="quiz-card card-amber"
-        aria-label="開啟 英文單選題測驗中心 (Single-Choice Quizzes Hub)"
+        aria-label="開啟 英文字彙字識 3-3 — 單選題測驗"
       >
         <div class="card-icon-wrap" aria-hidden="true">
           <!-- Check Circle / Multiple Choice Icon -->
@@ -447,11 +457,12 @@
 
         <div class="card-body">
           <div class="card-meta">
-            <span class="mode-tag">互動單選題庫 · Single-Choice Hub</span>
+            <span class="mode-tag">Multiple Choice · Hints</span>
           </div>
-          <h2 class="card-title">英文單選題測驗中心 (Single-Choice Quizzes Hub)</h2>
+          <h2 class="card-title">英文字彙字識 3-3 — 單選題測驗</h2>
+          <p class="card-subtitle-en">AMC Vocabulary Ch. 3-3 — Single-Choice Quiz</p>
           <p class="card-desc">
-            以 Astro 打造的互動式英文單選題練習平台，提供即時作答回饋，涵蓋核心字彙辨析與閱讀理解題型。
+            Quick-check your comprehension with four-option multiple-choice questions and built-in word hints for Chapter 3-3.
           </p>
         </div>
 
@@ -473,13 +484,13 @@
         <line x1="12" y1="8" x2="12.01" y2="8" />
       </svg>
       <div>
-        <strong>學習小建議：</strong> 建議先從「單元單字填空測驗」建立基礎印象，再進入「隨機填空測驗」強化拼寫記憶，最後透過「英文單選題測驗中心」進行綜合語意辨析。
+        <strong>學習小建議：</strong> 建議先從「填空練習 (依序)」建立基礎拼寫印象，再挑戰「填空練習 (隨機)」強化主動記憶，最後透過「單選題測驗」進行快速語意辨析。
       </div>
     </aside>
 
     <!-- Footer -->
     <footer class="hub-footer">
-      <p>Interactive English Study Portal · 點擊卡片將於新分頁開啟對應測驗</p>
+      <p>AMC English Vocabulary · Chapter 3-3 · 點擊卡片將於新分頁開啟對應測驗</p>
     </footer>
   </main>
 </body>
